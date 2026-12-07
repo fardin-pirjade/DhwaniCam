@@ -140,8 +140,8 @@ At 1 m, 2–14 kHz band, with ±0.5 dB microphone gain mismatch and 16-bit quant
 ## Quick start
 
 ```bash
-git clone https://github.com/fardin-pirjade/DhawaniCam.git
-cd DhawaniCam
+git clone https://github.com/fardin-pirjade/DhwaniCam.git
+cd DhwaniCam
 pip install -r requirements.txt
 
 cd sim
@@ -152,7 +152,7 @@ cd ../host
 python dhwani_host.py --sim  # live viewer on simulated packets, no hardware needed
 ```
 
-**Interactive demo:** open [`web/index.html`](web/index.html) in a browser. With GitHub Pages enabled it is at `https://fardin-pirjade.github.io/DhawaniCam/web/`.
+**Interactive demo:** open [`web/index.html`](web/index.html) in a browser. With GitHub Pages enabled it is at `https://fardin-pirjade.github.io/DhwaniCam/web/`.
 
 **Hardware:** open `hardware/dhwanicam.kicad_pro` in KiCad 7 or newer. **Firmware:** see [`firmware/README.md`](firmware/README.md).
 
